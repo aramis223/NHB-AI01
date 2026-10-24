@@ -24,3 +24,13 @@ Desktop.ini
 
 # Local working backups
 backups/
+
+# Sparx Enterprise Architect model database
+*.qea
+*.qea-journal
+*.qea-shm
+*.qea-wal
+*.qeax
+*.qeax-journal
+*.qeax-shm
+*.qeax-wal
