@@ -1,0 +1,26 @@
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Editor settings
+.vscode/
+.idea/
+
+# Credentials and sensitive configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secrets*
+
+# Sparx EA temporary and lock files
+*.lck
+
+# Local working backups
+backups/
