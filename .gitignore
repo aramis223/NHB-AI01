@@ -34,3 +34,13 @@ backups/
 *.qeax-journal
 *.qeax-shm
 *.qeax-wal
+
+# Sparx Enterprise Architect
+*.qea
+*.qea-journal
+*.qea-shm
+*.qea-wal
+*.qeax
+*.qeax-journal
+*.qeax-shm
+*.qeax-wal
